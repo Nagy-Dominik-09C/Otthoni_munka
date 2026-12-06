@@ -38,9 +38,13 @@ body {
     transform: scale(1.05);
 }
 
-li, h1 {
+.Felsorolas h1, ul, li {
     color: #fa9549;
     font-size: 20px;
+    margin-left: 5px;
+}
+
+.ContentContainer h1 {
     margin-left: 5px;
 }
 
