@@ -57,10 +57,15 @@ a {
     text-decoration: none;
 }
 
+h1 {
+    margin-left: 10px;
+}
+
 .BarContainer {
     flex: 1;
     display: flex;
     flex-direction: column;
+    height: 100vh;
 }
 
 .TopBar {
@@ -77,21 +82,120 @@ a {
 }
 
 .ContentContainer {
-    margin: 10px 5px;
+    flex: 1;
+    padding: 10px 5px;
+    padding-right: 25px;
+    display: flex;
+    overflow-y: auto;
 
     .Selector {
+        margin-left: auto;
         border: #fa9549 solid 2px;
-        float: right;
         background-color: lightgray;
+        width: 10vw;
+        max-height: 95vh;
+        overflow-y: auto;
+        position: sticky;
+        top: 0;
+        bottom: 0;
         
         ul, li {
             color: black;
-            text-align: left;
+            text-align: center;
+            font-size: 20px;
         }
 
         h1 {
-            margin-left: 5px;
-            font-size: 20px;
+            margin-left: 15px;
+            font-size: 25px;
+        }
+
+        li:hover {
+            color: #fa9549;
         }
     } 
+}
+
+.Milestone {
+    width: 80vw;
+    padding-left: 10px;
+
+    p {
+        text-align: justify;
+    }
+
+    hr {
+        border-color: black;
+        clear: both;
+    }
+}
+
+.Hub-Upgrades {
+    display: flex;
+    flex-wrap: wrap;
+    border-top: black solid 2px;
+    border-left: black solid 2px;
+
+    img {
+        float: right;
+        margin-left: 10px;
+        margin-bottom: 10px;
+        max-height: 300px;
+        max-width: 550px;
+    }
+
+    div {
+        width: calc(50% - 22px);
+        display: flow-root;
+        padding: 10px;
+        border-bottom: black solid 2px;
+        border-right: black solid 2px;
+        background-color: darkgray;
+    }
+}
+
+.Tiers {
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    div {
+        display: flex;
+        flex-direction: column;
+    }
+
+    li {
+        color: black;
+        font-size: 18px;
+    }
+
+    ul {
+        list-style: disc;
+    }
+
+    img {
+        display: block;
+        max-width: 550px;
+        margin-top: auto;
+        margin-left: auto;
+        margin-right: auto;
+        border: #fa9549 solid 2px;
+        box-shadow: 0 0 5px #fa9549;
+    }
+}
+
+#Tiers4 {
+    grid-template-columns: repeat(4, 1fr);
+
+    img {
+        max-width: 400px;
+    }
+}
+
+#Tiers5 {
+    grid-template-columns: repeat(5, 1fr);
+    
+    img {
+        max-width: 300px;
+    }
 }
