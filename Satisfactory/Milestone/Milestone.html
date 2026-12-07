@@ -29,15 +29,549 @@
         <div class="TopBar">
         </div>
         <div class="ContentContainer">
+            <div class="Milestone">
+                <div class="Hub-Upgrades" id="Hub-UpgradesR1">
+                    <div>
+                        <h1>Hub Upgrade 1</h1>
+                        <img src="images/Hub Upgrade/HU1.jpg" alt="">
+                        <p>Az első fejlesztéshez 10 darab vasrúdra (Iron Rod) van szükséged. Ennek teljesítésével megnyílik a felszerelés-műhely (Equipment Workshop) építésének lehetősége, valamint elkészítheted az első hordozható bányászgépedet (Portable Miner). Ezzel párhuzamosan a hátizsákod 3 extra hellyel bővül, és a HUB belsejében megjelenik egy személyes tárolóláda is.</p>
+                    </div>
+                    <div>
+                        <h1>Hub Upgrade 2</h1>
+                        <img src="images/Hub Upgrade/HU2.jpg" alt="">
+                        <p>A második lépés 20 darab vasrudat (Iron Rod) és 10 darab vaslemezt (Iron Plate) igényel. Jutalmul megkapod a kohót (Smelter) és az elektromos vezetékek (Power Line) építését, illetve megtanulod a rézöntvény (Copper Ingot), a huzal (Wire) és a kábel (Cable) előállítását. Emellett a HUB oldalára felkerül az első, 20 MW-os Biomass Burner áramfejlesztő, a szkennered pedig képessé válik a rézérc felkutatására.</p>
+                    </div>
+                    <div id="Hub-UpgradesR2">
+                        <h1>Hub Upgrade 3</h1>
+                        <img src="images/Hub Upgrade/HU3.jpg" alt="">
+                        <p>A harmadik mérföldkőhöz 20 vaslemezre (Iron Plate), 20 vasrúdra (Iron Rod) és 20 huzalra (Wire) lesz szükséged. Ezzel feloldod a szerelőgépet (Constructor) és az első villanyoszlopot (Power Pole Mk.1), a receptjeid pedig kiegészülnek a betonnal (Concrete), a csavarral (Screw) és a megerősített vaslemezzel (Reinforced Iron Plate). A szkennered innentől a mészkőlelőhelyeket is képes megkeresni.</p>
+                    </div>
+                    <div>
+                        <h1>Hub Upgrade 4</h1>
+                        <img src="images/Hub Upgrade/HU4.jpg" alt="">
+                        <p>A negyedik fejlesztéshez 75 vaslemezt (Iron Plate), 20 kábelt (Cable) és 10 betont (Concrete) kell leadnod. Ennek köszönhetően végre megépítheted az első szállítószalagokat (Conveyor Belt Mk.1) és a hozzájuk tartozó szalagtartó oszlopokat (Conveyor Pole), valamint a hátizsákod újabb 3 hellyel gyarapodik.</p>
+                    </div>
+                    <div id="Hub-UpgradesR3">
+                        <h1>Hub Upgrade 5</h1>
+                        <img src="images/Hub Upgrade/HU5.jpg" alt="">
+                        <p>Az ötödik szint eléréséhez 75 vasrúdra (Iron Rod), 50 kábelre (Cable) és 20 betonra (Concrete) van szükség. A teljesítéssel megnyílik az automata bányászgép (Miner Mk.1) és a tárolókonténer (Storage Container) építése, amivel megkezdheted a teljes automatizálást. A HUB épületére ekkor kerül fel a második, szintén 20 MW-os Biomass Burner, és ismét kapsz 3 extra hátizsákhelyet.</p>
+                    </div>
+                    <div>
+                        <h1>Hub Upgrade 6</h1>
+                        <img src="images/Hub Upgrade/HU6.jpg" alt="">
+                        <p>Az utolsó bevezető fejlesztés 100 vasrudat (Iron Rod), 100 vaslemezt (Iron Plate), 100 huzalt (Wire) és 50 betont (Concrete) kér. Jutalmul feloldod az űrliftet (Space Elevator), az önállóan bárhová lerakható Biomass Burnert, valamint a levelekből és fából készíthető Biomass receptjét. Ezzel aktiválódik a HUB tetején landoló teherszállító űrhajó (FICSIT Freighter), és megnyílik előtted a Tier 1 és Tier 2 összes fejlesztése.</p>
+                    </div>
+                </div>
+                <h1>Tier 1:</h1>
+                <hr>
+                <div class="Tiers">
+                    <div id="BaseBuilding">
+                        <h1>Base Building</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 200× Concrete (beton), 100× Iron Plate (vaslemez), 100× Iron Rod (vasrúd)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 2 perc</li>
+                            <li>Feloldások: Megnyílnak a gyárépítéshez elengedhetetlen alapzatok (Foundations – 1m, 2m, 4m), rámpák (Ramps – 1m, 2m, 4m), alapfalak (Walls), valamint a kilátótorony (Lookout Tower), amivel felülről tervezheted meg a bázisodat.</li>
+                        </ul>
+                        <img src="images/Tier 1/BB.jpg" alt="">
+                    </div>
+                    <div id="Logistics">
+                        <h1>Logistics</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 150× Iron Plate (vaslemez), 150× Iron Rod (vasrúd), 300× Wire (huzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 4 perc</li>
+                            <li>Feloldások: Feloldod a szállítószalag-elosztót (Conveyor Splitter), az egyesítőt (Conveyor Merger) és a függőleges szállítóliftet (Conveyor Lift Mk.1). Emellett megjelenik az épületek hatékonyságát mutató kijelző (Productivity Display / Building Efficiency Stat) is a gépek menüjében.</li>
+                        </ul>
+                        <img src="images/Tier 1/LOG.jpg" alt="">
+                    </div>
+                    <div id="FieldResearch">
+                        <h1>Field Research</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 300× Wire (huzal), 300× Screw (csavar), 100× Iron Plate (vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 3 perc</li>
+                            <li>Feloldások: Megnyílik a kutatóállomás (MAM), a térkép (M gomb), a tárgy-szkenner (Object Scanner), a külön lerakható személyes tárolóláda (Personal Storage Box), valamint a hátizsákod 3 extra hellyel bővül (+3 Inventory Slots).</li>
+                        </ul>
+                        <img src="images/Tier 1/MAM.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 2:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="PartAssembly">
+                        <h1>Part Assembly</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 200× Cable (kábel), 200× Iron Rod (vasrúd), 500× Screw (csavar), 300× Iron Plate (vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 6 perc</li>
+                            <li>Feloldások: Megnyílik a kétbemenetes összeszerelőgép (Assembler), valamint a rézlemez (Copper Sheet), a forgórész (Rotor), a moduláris keret (Modular Frame) és az űrlift első fázisához szükséges intelligens burkolat (Smart Plating) receptje.</li>
+                        </ul>
+                        <img src="images/Tier 2/SE.jpg" alt="">
+                    </div>
+                    <div id="ObstacleClearing">
+                        <h1>Obstacle Clearing</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 500× Screw (csavar), 100× Cable (kábel), 100× Concrete (beton)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 3 perc</li>
+                            <li>Feloldások: Megkapod a fákat és bokrokat gyorsan kivágó láncfűrészt (Chainsaw), a hatékonyabb szilárd bioüzemanyag (Solid Biofuel) receptjét, valamint +3 hátizsákhelyet (+3 Inventory Slots).</li>
+                        </ul>
+                        <img src="images/Tier 2/OC.jpg" alt="">
+                    </div>
+                    <div id="JumpPads">
+                        <h1>Jump Pads</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Rotor (forgórész), 300× Iron Plate (vaslemez), 150× Cable (kábel)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 4 perc</li>
+                            <li>• Feloldások: Megépítheted a magasba katapultáló ugrópadot (Jump Pad) és a zuhanási sebzést elnyelő zselés érkezőpadot (U-Jelly Landing Pad).</li>
+                        </ul>
+                        <img src="images/Tier 2/JP.jpg" alt="">    
+                    </div>
+                    <div id="RSBP">
+                        <h1>Resource Sink Bonus Program</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 400× Concrete (beton), 500× Wire (huzal), 200× Iron Rod (vasrúd), 200× Iron Plate (vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 3 perc</li>
+                            <li>Feloldások: Megépítheted a felesleges tárgyakból kuponokat gyártó AWESOME Sink darálót és a jutalmakat kínáló AWESOME Shop boltot, emellett feloldod az épületek átfestésére szolgáló Customizer funkciót.</li>
+                        </ul>
+                        <img src="images/Tier 2/RSBP.jpg" alt="">
+                    </div>
+                    <div id="LogisticsMK2">
+                        <h1>Logistics MK.2</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Reinforced Iron Plate (megerősített vaslemez), 50× Rotor (forgórész), 300× Iron Plate (vaslemez), 200× Concrete (beton)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 4 perc</li>
+                            <li>• Feloldások: Feloldod a 120 tárgy/perc sebességű Conveyor Belt Mk.2 szállítószalagot, a függőleges Conveyor Lift Mk.2 liftet, valamint az egymásra építhető Stackable Conveyor Pole szalagtartót.</li>
+                        </ul>
+                        <img src="images/Tier 2/LOGMK2.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 3:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers4">
+                    <div id="CoalPower">
+                        <h1>Coal Power</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 150× Reinforced Iron Plate (megerősített vaslemez), 50× Rotor (forgórész), 500× Cable (kábel)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 8 perc</li>
+                            <li>Feloldások: Megnyílik a teljesen automatizált áramtermelést biztosító szénerőmű (Coal-Powered Generator), a vízszivattyú (Water Extractor), a csővezeték-hálózat elemei (Pipeline Mk.1, Pipeline Support, Pipeline Junction, Pipeline Pump Mk.1, Fluid Buffer), valamint a szkennered képessé válik a szénlelőhelyek (Coal) felkutatására.</li>
+                        </ul>
+                        <img src="images/Tier 3/CP.jpg" alt="">
+                    </div>
+                    <div id="VehicularTransport">
+                        <h1>Vehicular Transport</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 25× Modular Frame (moduláris keret), 100× Rotor (forgórész), 200× Cable (kábel), 400× Iron Rod (vasrúd)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 4 perc</li>
+                            <li>Feloldások: Megépítheted az automata nyersanyagszállításra és felfedezésre is alkalmas traktort (Tractor) és a járművek be- és kirakodását végző állomást (Truck Station), emellett +3 hátizsákhelyet (+3 Inventory Slots) kapsz.</li>
+                        </ul>
+                        <img src="images/Tier 3/VT.jpg" alt="">
+                    </div>
+                    <div id="BasicSteelProduction">
+                        <h1>Basic Steel Production</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Modular Frame (moduláris keret), 150× Rotor (forgórész), 300× Concrete (beton), 1000× Wire (huzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 8 perc</li>
+                            <li>Feloldások: Feloldod a két ércet ötvöző öntödét (Foundry), valamint az acélöntvény (Steel Ingot), az acélgerenda (Steel Beam), az acélcső (Steel Pipe) és az űrlift második fázisához szükséges sokoldalú váz (Versatile Framework) receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 3/BSP.jpg" alt="">
+                    </div>
+                    <div id="EnhancedAssetSecurity">
+                        <h1>Enhanced Asset Security</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Reinforced Iron Plate (megerősített vaslemez), 600× Iron Rod (vasrúd), 1500× Wire (huzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 3 perc</li>
+                            <li>Feloldások: Megkapod a sokkal nagyobb hatótávú és sebzésű közelharci fegyvert (Xeno-Basher), +1 kézi felszereléshelyet (+1 Hand Slot) és +3 hátizsákhelyet (+3 Inventory Slots).</li>
+                        </ul>
+                        <img src="images/Tier 3/EAS.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 4:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="AdvancedSteelProduction">
+                        <h1>Advanced Steel Production</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Steel Pipe (acélcső), 100× Modular Frame (moduláris keret), 200× Rotor (forgórész), 500× Concrete (beton)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Megépítheted a kétszeres kitermelési sebességű Miner Mk.2 bányászgépet, valamint feloldod a burkolt ipari gerenda (Encased Industrial Beam), az állórész (Stator), a motor (Motor) és az űrlift második fázisához szükséges automatizált huzalozás (Automated Wiring) receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 4/ASP.jpg" alt="">
+                    </div>
+                    <div id="LogisticsMK3">
+                        <h1>Logistics MK.3</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 200× Steel Beam (acélgerenda), 200× Steel Pipe (acélcső), 400× Reinforced Iron Plate (megerősített vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Feloldod a percenként 270 tárgy szállítására képes Conveyor Belt Mk.3 szállítószalagot, a függőleges Conveyor Lift Mk.3 liftet, a dupla méretű és két be-/kimenetes ipari tárolókonténert (Industrial Storage Container), valamint az egymásra építhető csőtartót (Stackable Pipeline Support).</li>
+                        </ul>
+                        <img src="images/Tier 4/LOGMK3.jpg" alt="">
+                    </div>
+                    <div id="FICSITBlueprints">
+                        <h1>FICSIT Blueprints</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Modular Frame (moduláris keret), 200× Steel Beam (acélgerenda), 500× Cable (kábel), 1000× Concrete (beton)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Megnyílik a 32×32×32 méteres (4×4 alapzatnyi) épületsablonok készítésére szolgáló Blueprint Designer Mk.1, valamint az építőpisztoly tervrajzkezelő funkciója (Build Gun Upgrade: Blueprints).</li>
+                        </ul>
+                        <img src="images/Tier 4/FB.jpg" alt="">
+                    </div>
+                    <div id="ExpandedPowerInfrastructure">
+                        <h1>Expanded Power Infrastructure</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Encased Industrial Beam (burkolt ipari gerenda), 100× Steel Beam (acélgerenda), 200× Modular Frame (moduláris keret), 2000× Wire (huzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Megépítheted a 100 MWh kapacitású akkumulátort (Power Storage), valamint a nagy távolságú vezetékekhez és gyors Zipline-közlekedéshez használható nagyfeszültségű oszlopokat (Power Tower és Power Tower Platform).</li>
+                        </ul>
+                        <img src="images/Tier 4/EPI.jpg" alt="">
+                    </div>
+                    <div id="Hypertubes">
+                        <h1>Hypertubes</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Encased Industrial Beam (burkolt ipari gerenda), 300× Steel Pipe (acélcső), 500× Copper Sheet (rézlemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Feloldod a bázisok közötti villámgyors személyszállítást biztosító csőrendszer elemeit (Hypertube, Hypertube Entrance, Hypertube Support, Stackable Hypertube Support).</li>
+                        </ul>
+                        <img src="images/Tier 4/HYP.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 5:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="Jetpack">
+                        <h1>Jetpack</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Motor (motor), 1000× Cable (kábel), 1000× Iron Plate (vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 12 perc</li>
+                            <li>Feloldások: Megnyílik az olajkút (Oil Extractor), a folyadékok feldolgozására szolgáló finomító (Refinery) és az áramlásszabályozó szelep (Valve). Emellett feloldod a műanyag (Plastic), a gumi (Rubber), az üzemanyag (Fuel), a nehézolaj-maradék (Heavy Oil Residue), a kőolajkoksz (Petroleum Coke) és az áramköri lap (Circuit Board) receptjét, a szkennered pedig képes lesz nyersolajat (Crude Oil) keresni.</li>
+                        </ul>
+                        <img src="images/Tier 5/JH.jpg" alt="">
+                    </div>
+                    <div id="OilProcessing">
+                        <h1>Oil Processing</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Motor (motor), 100× Encased Industrial Beam (burkolt ipari gerenda), 500× Steel Pipe (acélcső), 500× Copper Sheet (rézlemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 12 perc</li>
+                            <li>Feloldások: Megnyílik az olajkút (Oil Extractor), a folyadékok feldolgozására szolgáló finomító (Refinery) és az áramlásszabályozó szelep (Valve). Emellett feloldod a műanyag (Plastic), a gumi (Rubber), az üzemanyag (Fuel), a nehézolaj-maradék (Heavy Oil Residue), a kőolajkoksz (Petroleum Coke) és az áramköri lap (Circuit Board) receptjét, a szkennered pedig képes lesz nyersolajat (Crude Oil) keresni.</li>
+                        </ul>
+                        <img src="images/Tier 5/OP.jpg" alt="">
+                    </div>
+                    <div id="LogisticsMK4">
+                        <h1>Logistics MK.4</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Heavy Modular Frame (nehéz moduláris keret), 100× Computer (számítógép), 200× Encased Industrial Beam (burkolt ipari gerenda)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 8 perc</li>
+                            <li>Feloldások: Feloldod a percenként 480 tárgy szállítására képes Conveyor Belt Mk.4 szállítószalagot, a függőleges Conveyor Lift Mk.4 liftet, valamint a traktornál jóval nagyobb rakterű szállítójárművet (Truck).</li>
+                        </ul>
+                        <img src="images/Tier 5/LOGMK4.jpg" alt="">
+                    </div>
+                    <div id="FluidPackaging">
+                        <h1>Fluid Packaging</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 200× Plastic (műanyag), 400× Steel Beam (acélgerenda), 1000× Copper Sheet (rézlemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 8 perc</li>
+                            <li>Feloldások: Megépítheted a folyadékokat kannákba töltő és kicsomagoló Packager gépet, valamint feloldod az üres műanyag kanna (Empty Canister) és az összes csomagolt folyadék (víz, olaj, üzemanyag, folyékony bioüzemanyag) receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 5/LP.jpg" alt="">
+                    </div>
+                    <div id="PetroleumPower">
+                        <h1>Petroleum Power</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Motor (motor), 100× Encased Industrial Beam (burkolt ipari gerenda), 200× Rubber (gumi), 200× Plastic (műanyag)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Megnyílik a 250 MW teljesítményű üzemanyag-generátor (Fuel-Powered Generator) és a 2400 m³ kapacitású ipari folyadéktartály (Industrial Fluid Buffer), a szkennered pedig képessé válik a Caterium Ore lelőhelyek felkutatására.</li>
+                        </ul>
+                        <img src="images/Tier 5/PP.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 6:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="IndustrialManufacturing">
+                        <h1>Industrial Manufacturing</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 200× Motor (motor), 200× Modular Frame (moduláris keret), 400× Plastic (műanyag), 1000× Cable (kábel)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megnyílik a négybemenetes összeszerelőgép (Manufacturer), valamint a számítógép (Computer), a nehéz moduláris keret (Heavy Modular Frame), és az űrlift harmadik fázisához szükséges moduláris motor (Modular Engine) és adaptív vezérlőegység (Adaptive Control Unit) receptje.</li>
+                        </ul>
+                        <img src="images/Tier 6/IM.jpg" alt="">
+                    </div>
+                    <div id="MonorailTechnology">
+                        <h1>Monorail Technology</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 250× Motor (motor), 500× Encased Industrial Beam (burkolt ipari gerenda), 1000× Steel Beam (acélgerenda), 1000× Steel Pipe (acélcső)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Megépítheted az elektromos mozdonyt (Electric Locomotive), a tehervagont (Freight Car), a vasúti sínt (Railway), az állomást (Train Station), a szilárd és folyadékszállító rakodóplatformokat (Freight Platform, Fluid Freight Platform, Empty Platform), valamint a vágányzáró ütközőbakot (Buffer Stop).</li>
+                        </ul>
+                        <img src="images/Tier 6/MT.jpg" alt="">
+                    </div>
+                    <div id="RailwaySignalling">
+                        <h1>Railway Signalling</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Computer (számítógép), 400× Steel Pipe (acélcső), 1000× Copper Sheet (rézlemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Feloldod a többvonatos hálózatok ütközésmentes irányításához szükséges térközjelzőt (Block Signal) és útvonaljelzőt (Path Signal).</li>
+                        </ul>
+                        <img src="images/Tier 6/RS.jpg" alt="">
+                    </div>
+                    <div id="PipelineEngineeringMK2">
+                        <h1>Pipeline Engineering MK.2</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Heavy Modular Frame (nehéz moduláris keret), 1000× Plastic (műanyag), 1000× Rubber (gumi)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Megépítheted a kétszeres, 600 m³/perc áteresztőképességű Pipeline Mk.2 csővezetéket és az 50 méteres emelőmagasságot biztosító Pipeline Pump Mk.2 szivattyút.</li>
+                        </ul>
+                        <img src="images/Tier 6/PEMK2.jpg" alt="">
+                    </div>
+                    <div id="FICSITBlueprintsMK2">
+                        <h1>FICSIT Blueprint MK.2</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Heavy Modular Frame (nehéz moduláris keret), 100× Computer (számítógép), 400× Rubber (gumi), 1500× Concrete (beton)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Feloldod a megnövelt, 40×40×40 méteres (5×5 alapzatnyi) építési területtel rendelkező Blueprint Designer Mk.2 tervezőt.</li>
+                        </ul>
+                        <img src="images/Tier 6/FBMK2.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 7:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="BauxiteRefinement">
+                        <h1>Bauxite Refinement</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Computer (számítógép), 100× Heavy Modular Frame (nehéz moduláris keret), 250× Motor (motor), 500× Rubber (gumi)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Feloldod az alumíniumgyártás teljes alapláncát – a timföldoldatot (Alumina Solution), a csomagolt timföldoldatot (Packaged Alumina Solution), az alumíniumhulladékot (Aluminum Scrap), az alumíniumöntvényt (Aluminum Ingot), az alumíniumlemezt (Alclad Aluminum Sheet) és az alumíniumházat (Aluminum Casing) –, emellett a szkennered képessé válik a Bauxite és a Raw Quartz lelőhelyek felkutatására.</li>
+                        </ul>
+                        <img src="images/Tier 7/BR.jpg" alt="">
+                    </div>
+                    <div id="Hoverpack">
+                        <h1>Hoverpack</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Alclad Aluminum Sheet (alumíniumlemez), 100× Heavy Modular Frame (nehéz moduláris keret), 100× Computer (számítógép), 250× Motor (motor)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Megkapod a közeli elektromos hálózatról (villanyoszlopokról, gépekről, sínekről) vezeték nélkül táplált, lebegést és könnyű építkezést biztosító Hoverpack felszerelést, valamint +3 hátizsákhelyet (+3 Inventory Slots).</li>
+                        </ul>
+                        <img src="images/Tier 5/JH.jpg" alt="">
+                    </div>
+                    <div id="LogisticsMK5">
+                        <h1>Logistics MK.5</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Alclad Aluminum Sheet (alumíniumlemez), 200× Encased Industrial Beam (burkolt ipari gerenda), 300× Reinforced Iron Plate (megerősített vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 1 perc</li>
+                            <li>Feloldások: Feloldod a percenként 780 tárgy szállítására képes Conveyor Belt Mk.5 szállítószalagot és a hozzá tartozó függőleges Conveyor Lift Mk.5 liftet.</li>
+                        </ul>
+                        <img src="images/Tier 7/LOGMK5.jpg" alt="">
+                    </div>
+                    <div id="HazmatSuit">
+                        <h1>Hazmat Suit</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Aluminum Casing (alumíniumház), 50× Gas Filter (gázszűrő), 500× Quickwire (gyorshuzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 5 perc</li>
+                            <li>Feloldások: Megkapod a radioaktív sugárzás ellen védő Hazmat Suit védőruhát és a működéséhez szükséges jódozott szűrő (Iodine-Infused Filter) receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 7/HS.jpg" alt="">
+                    </div>
+                    <div id="ControlSystemDevelopment">
+                        <h1>Control System Development</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 200× Alclad Aluminum Sheet (alumíniumlemez), 400× Aluminum Casing (alumíniumház), 200× Computer (számítógép), 1000× Plastic (műanyag)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megépítheted a két folyadékot és két szilárd alapanyagot keverő Blender gépet, valamint feloldod a kénsavat (Sulfuric Acid), a csomagolt kénsavat (Packaged Sulfuric Acid), az akkumulátort (Battery), a rádióvezérlő egységet (Radio Control Unit), a szuperszámítógépet (Supercomputer) és az űrlift negyedik fázisához szükséges Assembly Director System receptjét. A szkennered ekkortól a kénlelőhelyeket (Sulfur) is megtalálja.</li>
+                        </ul>
+                        <img src="images/Tier 7/CSD.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 8:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="AeronauticalEngineering">
+                        <h1>Aeronautical <br> Engineering</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Radio Control Unit (rádióvezérlő egység), 100× Alclad Aluminum Sheet (alumíniumlemez), 200× Aluminum Casing (alumíniumház), 300× Motor (motor)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Megépítheted a távoli gyárak közötti légi szállítást biztosító drónállomást (Drone Port) és a rajta közlekedő szállítódrónt (Drone).</li>
+                        </ul>
+                        <img src="images/Tier 8/AE.jpg" alt="">
+                    </div>
+                    <div id="NuclearPower">
+                        <h1>Nuclear Power</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Supercomputer (szuperszámítógép), 250× Heavy Modular Frame (nehéz moduláris keret), 1000× Cable (kábel), 2000× Concrete (beton)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megnyílik a 2500 MW teljesítményű atomerőmű (Nuclear Power Plant), a kapszulázott uráncella (Encased Uranium Cell), az urán fűtőelem (Uranium Fuel Rod), az űrlift negyedik fázisához szükséges mágneses mező generátor (Magnetic Field Generator), valamint a szkennered képessé válik az uránlelőhelyek (Uranium) felkutatására.</li>
+                        </ul>
+                        <img src="images/Tier 8/NP.jpg" alt="">
+                    </div>
+                    <div id="AdvancedAluminumProduction">
+                        <h1>Advanced Aluminum Production</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Radio Control Unit (rádióvezérlő egység), 200× Alclad Aluminum Sheet (alumíniumlemez), 400× Aluminum Casing (alumíniumház), 3000× Wire (huzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Megépítheted a nagy nyomású gáz- és folyadékforrások kiaknázására szolgáló Resource Well Pressurizer és Resource Well Extractor épületeket, emellett feloldod az üres folyadéktartály (Empty Fluid Tank), a csomagolt nitrogéngáz (Packaged Nitrogen Gas), a csomagolt salétromsav (Packaged Nitric Acid), a hűtőrendszer (Cooling System) és az egyesített moduláris keret (Fused Modular Frame) receptjét. A szkennered innentől a nitrogéngáz-lelőhelyeket (Nitrogen Gas) is megtalálja.</li>
+                        </ul>
+                        <img src="images/Tier 8/AAP.jpg" alt="">
+                    </div>
+                    <div id="Leading-EdgeProduction">
+                        <h1>Leading-Edge Production</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Fused Modular Frame (egyesített moduláris keret), 100× Supercomputer (szuperszámítógép), 250× Steel Pipe (acélcső), 1000× Heavy Modular Frame (nehéz moduláris keret)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megnyílik a percenként akár 1200 nyersanyag kitermelésére képes Miner Mk.3 bányászgép, a turbómotor (Turbo Motor), valamint az űrlift negyedik fázisához szükséges Thermal Propulsion Rocket receptje.</li>
+                        </ul>
+                        <img src="images/Tier 8/LEP.jpg" alt="">
+                    </div>
+                    <div id="ParticleEnrichment">
+                        <h1>Particle Enrichment</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Turbo Motor (turbómotor), 100× Fused Modular Frame (egyesített moduláris keret), 200× Cooling System (hűtőrendszer), 2500× Quickwire (gyorshuzal)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megépítheted az óriási energiaigényű részecskegyorsítót (Particle Accelerator), és feloldod a radioaktív hulladék újrafeldolgozásához és a végjátékhoz szükséges recepteket: a salétromsavat (Nitric Acid), a nem hasadó uránt (Non-fissile Uranium), a plutóniumpelletet (Plutonium Pellet), a kapszulázott plutóniumcellát (Encased Plutonium Cell), a plutónium fűtőelemet (Plutonium Fuel Rod), a rézport (Copper Powder), a nyomásmérő kockát (Pressure Conversion Cube), valamint az űrlift negyedik fázisához szükséges Nuclear Pasta receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 8/PE.jpg" alt="">
+                    </div>
+                </div>
+                <hr>
+                <h1>Tier 9:</h1>
+                <hr>
+                <div class="Tiers" id="Tiers5">
+                    <div id="MatterConversion">
+                        <h1>Matter Conversion</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Fused Modular Frame (egyesített moduláris keret), 250× Radio Control Unit (rádióvezérlő egység), 500× Cooling System (hűtőrendszer)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megépítheted az érceket egymásba átalakító és kvantum-alapanyagokat előállító Converter gépet, feloldod a gyémánt (Diamonds), az időkristály (Time Crystal), a Ficsite Ingot, a Ficsite Trigon, a Reanimated SAM, a SAM Fluctuator és az űrlift ötödik fázisához szükséges Biochemical Sculptor receptjét, a szkennered pedig képessé válik a SAM lelőhelyek felkutatására.</li>
+                        </ul>
+                        <img src="images/Tier 9/MC.jpg" alt="">
+                    </div>
+                    <div id="QuantumEncoding">
+                        <h1>Quantum Encoding</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 50× Time Crystal (időkristály), 100× Ficsite Trigon, 200× Turbo Motor (turbómotor), 400× Supercomputer (szuperszámítógép)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 20 perc</li>
+                            <li>Feloldások: Megnyílik a játék legösszetettebb alkatrészeit gyártó Quantum Encoder, valamint feloldod a gerjesztett fotonikus anyagot (Excited Photonic Matter), a sötét anyag maradékot (Dark Matter Residue), a sötét anyag kristályt (Dark Matter Crystal), a szuperpozíciós oszcillátort (Superposition Oscillator), a neurális kvantumprocesszort (Neural-Quantum Processor), a szintetikus energiaszilánkot (Synthetic Power Shard), és az űrlift ötödik fázisához szükséges AI Expansion Server receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 9/QE.jpg" alt="">
+                    </div>
+                    <div id="FICSITBlueprintsMK3">
+                        <h1>FICSIT Blueprints MK.3</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Neural-Quantum Processor (neurális kvantumprocesszor), 250× Time Crystal (időkristály), 500× Ficsite Trigon, 500× Fused Modular Frame (egyesített moduláris keret)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 15 perc</li>
+                            <li>Feloldások: Megépítheted a legnagyobb, 48×48×48 méteres (6×6 alapzatnyi) építési területtel rendelkező Blueprint Designer Mk.3 tervezőt.</li>
+                        </ul>
+                        <img src="images/Tier 9/FBMK3.jpg" alt="">
+                    </div>
+                    <div id="SpatialEnergyRegulation">
+                        <h1>Spatial Energy Regulation</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 100× Superposition Oscillator (szuperpozíciós oszcillátor), 250× Time Crystal (időkristály), 500× Ficsite Trigon, 1000× SAM Fluctuator</li>
+                            <li>Várakozási idő (FICSIT Freighter): 20 perc</li>
+                            <li>Feloldások: Megépítheted a két pont közötti azonnali teleportálást lehetővé tevő főportált (Main Portal) és mellékportált (Satellite Portal), valamint feloldod a működésükhöz szükséges szingularitáscellát (Singularity Cell) és az űrlift utolsó fázisához kellő Ballistic Warp Drive receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 9/SER.webp" alt="">
+                    </div>
+                    <div id="PeakEfficiency">
+                        <h1>Peak Efficiency</h1>
+                        <ul>
+                            <li>Szükséges nyersanyagok: 250× Time Crystal (időkristály), 250× Ficsite Trigon, 5000× Alclad Aluminum Sheet (alumíniumlemez), 10 000× Iron Plate (vaslemez)</li>
+                            <li>Várakozási idő (FICSIT Freighter): 10 perc</li>
+                            <li>Feloldások: Feloldod a percenként 1200 tárgy szállítására képes, világító Conveyor Belt Mk.6 szállítószalagot és a hozzá tartozó függőleges Conveyor Lift Mk.6 liftet, valamint a plutónium-hulladék teljes megsemmisítésére alkalmas Ficsonium és Ficsonium Fuel Rod receptjét.</li>
+                        </ul>
+                        <img src="images/Tier 9/LOGMK6.jpg" alt="">
+                    </div>
+                </div>
+            </div>
             <div class="Selector">
                 <h1 class="Tier">Tier 0:</h1>
                 <ul>
-                    <a href=""><li>Hub Upgrade 1</li></a>
-                    <a href=""><li>Hub Upgrade 2</li></a>
-                    <a href=""><li>Hub Upgrade 3</li></a>
-                    <a href=""><li>Hub Upgrade 4</li></a>
-                    <a href=""><li>Hub Upgrade 5</li></a>
-                    <a href=""><li>Hub Upgrade 6</li></a>
+                    <a href="#Hub-UpgradesR1"><li>Hub Upgrade 1</li></a>
+                    <a href="#Hub-UpgradesR1"><li>Hub Upgrade 2</li></a>
+                    <a href="#Hub-UpgradesR2"><li>Hub Upgrade 3</li></a>
+                    <a href="#Hub-UpgradesR2"><li>Hub Upgrade 4</li></a>
+                    <a href="#Hub-UpgradesR3"><li>Hub Upgrade 5</li></a>
+                    <a href="#Hub-UpgradesR3"><li>Hub Upgrade 6</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 1:</h1>
+                <ul>
+                    <a href="#BaseBuilding"><li>Base Building</li></a>
+                    <a href="#Logistics"><li>Logistics</li></a>
+                    <a href="#FieldResearch"><li>Field Research</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 2:</h1>
+                <ul>
+                    <a href="#PartAssembly"><li>Part Assembly</li></a>
+                    <a href="#ObstacleClearing"><li>Obstacle Clearing</li></a>
+                    <a href="#JumpPads"><li>Jump Pads</li></a>
+                    <a href="#ResourceSinkBonusProgram"><li>Resource Sink Bonus Program</li></a>
+                    <a href="#LogisticsMK2"><li>Logistics MK.2</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 3:</h1>
+                <ul>
+                    <a href="#CoalPower"><li>Coal Power</li></a>
+                    <a href="#VehicularTransport"><li>Vehicular Transport</li></a>
+                    <a href="#BasicSteelProduction"><li>Basic Steel Production</li></a>
+                    <a href="#EnhancedAssetSecurity"><li>Enhanced Asset Security</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 4:</h1>
+                <ul>
+                    <a href="#FICSITBlueprints"><li>FICSIT Blueprints</li></a>
+                    <a href="#LogisticsMK3"><li>Logistics MK.3</li></a>
+                    <a href="#AdvancedSteelProduction"><li>Advanced Steel Production</li></a>
+                    <a href="#ExpandedPowerInfrastructure"><li>Expanded Power Infrastructure</li></a>
+                    <a href="#Hypertubes"><li>Hypertubes</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 5:</h1>
+                <ul>
+                    <a href="#Jetpack"><li>Jetpack</li></a>
+                    <a href="#OilProcessing"><li>Oil Processing</li></a>
+                    <a href="#LogisticsMK4"><li>Logistics MK.4</li></a>
+                    <a href="#FluidPackaging"><li>Fluid Packaging</li></a>
+                    <a href="#PetroleumPower"><li>Petroleum Power</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 6:</h1>
+                <ul>
+                    <a href="#IndustrialManufacturing"><li>Industrial Manufacturing</li></a>
+                    <a href="#MonorailTechnology"><li>Monorail Technology</li></a>
+                    <a href="#RailwaySignalling"><li>Railway Signalling</li></a>
+                    <a href="#PipelineEngineeringMK2"><li>Pipeline Engineering MK.2</li></a>
+                    <a href="#FICSITBlueprintsMK2"><li>FICSIT Blueprints MK.2</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 7:</h1>
+                <ul>
+                    <a href="#BauxiteRefinement"><li>Bauxite Refinement</li></a>
+                    <a href="#Hoverpack"><li>Hoverpack</li></a>
+                    <a href="#LogisticsMK5"><li>Logistics MK.5</li></a>
+                    <a href="#HazmatSuit"><li>Hazmat Suit</li></a>
+                    <a href="#ControlSystemDevelopment"><li>Control System Development</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 8:</h1>
+                <ul>
+                    <a href="#AeronauticalEngineering"><li>Aeronautical Engineering</li></a>
+                    <a href="#NuclearPower"><li>Nuclear Power</li></a>
+                    <a href="#AdvancedAluminumProduction"><li>Advanced Aluminum Production</li></a>
+                    <a href="#Leading-EdgeProduction"><li>Leading-Edge Production</li></a>
+                    <a href="#ParticleEnrichment"><li>Particle Enrichment</li></a>
+                </ul>
+                <hr>
+                <h1 class="Tier">Tier 9:</h1>
+                <ul>
+                    <a href="#MatterConversion"><li>Matter Conversion</li></a>
+                    <a href="#QuantumEncoding"><li>Quantum Encoding</li></a>
+                    <a href="#FICSITBlueprintsMK3"><li>FICSIT Blueprints MK.3</li></a>
+                    <a href="#SpatialEnergyRegulation"><li>Spatial Energy Regulation</li></a>
+                    <a href="#PeakEfficiency"><li>Peak Efficiency</li></a>
                 </ul>
             </div>
         </div>
