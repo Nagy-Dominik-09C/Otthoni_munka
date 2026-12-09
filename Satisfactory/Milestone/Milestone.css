@@ -95,6 +95,7 @@ h1 {
         width: 10vw;
         max-height: 95vh;
         overflow-y: auto;
+        overflow-x: hidden;
         position: sticky;
         top: 0;
         bottom: 0;
@@ -175,7 +176,7 @@ h1 {
 
     img {
         display: block;
-        max-width: 550px;
+        max-width: calc(100% - 25px);
         margin-top: auto;
         margin-left: auto;
         margin-right: auto;
@@ -188,7 +189,7 @@ h1 {
     grid-template-columns: repeat(4, 1fr);
 
     img {
-        max-width: 400px;
+        max-width: calc(100% - 25px);
     }
 }
 
@@ -196,6 +197,6 @@ h1 {
     grid-template-columns: repeat(5, 1fr);
     
     img {
-        max-width: 300px;
+        max-width: calc(100% - 25px);
     }
 }
